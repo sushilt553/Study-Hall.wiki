@@ -1,6 +1,6 @@
 ## Mutations
 
-```JS
+```GQL
     mutation Signup($username: String!, $password: String!) {
         signup(username: $username, password: $password) {
             _id
