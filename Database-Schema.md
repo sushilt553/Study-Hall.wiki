@@ -23,6 +23,9 @@
 | `options`   | string    | not null, foreign key |
 | `answer`    | string    | not null, foreign key |
 | `date`      | datetime  | not null              |
+* `category` references `category` table
+* `options` references `option` table
+* `answer` references `answer` table
 
 ### `option`
 | column name | data type | details               |
