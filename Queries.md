@@ -1,6 +1,6 @@
 Queries
 
-```JS
+```GQL
 
 
     query Categories {
