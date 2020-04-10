@@ -1,0 +1,35 @@
+
+  {
+   data: {
+      category: {
+          _id: 1
+          name: "General Knowledge
+          questions: 
+            [{
+              _id: 1
+              title: "What is the capital city of Switzerland?" 
+              answer: {
+                  _id: 1
+                  title: "Bern"
+                }
+              options: {
+                  _id: 1
+                  title: ["Bern", "Kathmandu", "Washington", "Istanbul"] 
+                }
+            },
+            {
+              _id: 1
+              title: "What is the capital city of Nepal?" 
+              answer: {
+                  _id: 1
+                  title: "Bern"
+                }
+              options: {
+                  _id: 1
+                  title: ["Bern", "Kathmandu", "Washington", "Istanbul"] 
+                }
+             }]
+       }
+    }
+  }
+
